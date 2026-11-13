@@ -1,0 +1,21 @@
+#
+# Do not edit or delete this file.
+# Disable web proxy access on /configuration page instead.
+#
+
+serverAddr = "proxy-ec.us.solar-assistant.io"
+serverPort = 60000
+auth.method = "token"
+auth.token = "5ea1142c8350296e384e94643dfd7ade"
+user = "ec202f3026eae7f82f4a51aee37defb7"
+metadatas.fid = "171edcd3988e6220f879daff53f009b7"
+metadatas.hash = "a85e12b573be8dff63577aa34393270c"
+includes = ["./conf.d/*.toml"]
+
+[[proxies]]
+name = "web"
+type = "tcp"
+localPort = 80
+remotePort = 30000
+transport.useEncryption = true
+transport.useCompression = true

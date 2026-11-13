@@ -14,3 +14,10 @@ fingerprint/uck-vcio-shim.so
 
 # Local findings/notes containing LAN IPs / MACs — keep out of this PUBLIC repo.
 SA-ON-UCK-FINDINGS.md
+
+# large local build/transplant trees — not source
+kernel-source/
+sa-reverse/
+sa-stage/
+solar-assistant-transplant/
+*.bak
